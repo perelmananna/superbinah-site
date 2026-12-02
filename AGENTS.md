@@ -12,7 +12,7 @@
 - **Branches:** `main` is production. Topic branches merge into `main` by pull request.
 - **Deploys:** Vercel project `superbinah-site` builds every push to `main` using `vercel.json` (build `node build.js`, output `dist`, clean URLs, security headers). Domains superbinah.ai and www.superbinah.ai per the README. A push to `main` is a production release: it needs the Product Owner's approval.
 - **Adding a project:** follow the README ("Add a project").
-- **Names on the site:** the site copy still writes "superbinah" in lower case (commit afeab97, 21 November 2026). The names rule below (decided 2 December 2026) is newer; change existing copy only under a Jira issue.
+- **Names on the site:** since 2 December 2026 (Anna, SB-151) the site text writes "Superbinah" with a capital S, reversing the text part of commit afeab97 (21 November 2026). The logo SVG and PNG files were not changed; check them against the Figma masters before editing them.
 
 ## Working rules
 
