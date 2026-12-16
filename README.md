@@ -54,6 +54,10 @@ npx serve dist        # or open dist/index.html
 
 After that, every push to `main` deploys.
 
+## App downloads
+
+`vercel.json` sends `/download/imitzvah-mac`, `/download/imitzvah-windows` and `/download/imitzvah-linux` to the iMitzvah app zips in the Vercel Blob store `imitzvah-downloads` (Superbinah team). The iMitzvah repository's **Local app download** Action builds and uploads them. The redirects are temporary (307), so the files can move without breaking the links.
+
 ## Contact form
 
 The form opens the visitor's email app with the message addressed to the email in `content/site.json`. Make sure that address has a working mailbox or forwarding before launch.

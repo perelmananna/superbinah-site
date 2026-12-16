@@ -18,5 +18,10 @@
       "source": "/img/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     }
+  ],
+  "redirects": [
+    { "source": "/download/imitzvah-mac", "destination": "https://khbg9kfaatgd8v25.public.blob.vercel-storage.com/imitzvah/imitzvah-mac.zip", "permanent": false },
+    { "source": "/download/imitzvah-windows", "destination": "https://khbg9kfaatgd8v25.public.blob.vercel-storage.com/imitzvah/imitzvah-windows.zip", "permanent": false },
+    { "source": "/download/imitzvah-linux", "destination": "https://khbg9kfaatgd8v25.public.blob.vercel-storage.com/imitzvah/imitzvah-linux.zip", "permanent": false }
   ]
 }
